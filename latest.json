@@ -1,7 +1,7 @@
 {
-  "version": "0.2.10",
+  "version": "0.2.11",
   "channel": "alpha",
-  "apkUrl": "https://github.com/volve1337/yosi-break-alpha/releases/download/v0.2.10-alpha.1/yosi-break-0.2.10-alpha.apk",
-  "sha256": "9f4262595d018c75bc20432bd94c9907c83f054c8a89c2af61a83448f75a99ee",
-  "notes": "Alpha test build. Includes saved profile themes, Playback settings, Vyla playback and in-app update notices. Testers configure their own TMDB key in Profile → Player settings → Open Cinema. Signed with the existing test certificate for compatibility with earlier test APKs."
+  "apkUrl": "https://github.com/volve1337/yosi-break-alpha/releases/download/v0.2.11-alpha.1/yosi-break-0.2.11-alpha.apk",
+  "sha256": "82d310f84ba0d389ed6f0eb4d3594a803811e4cb9ffb0a15e67e6f54f9d8772d",
+  "notes": "Alpha test build. Internet watch parties (host-controlled play/pause/seek, up to 6 people), device-aware playback quality with dropped-frame fallback, saved themes and update notices. Player settings entry removed; existing preferences preserved. Catalog key included with owner approval. Same signing certificate as previous test APKs. Watch parties use PeerJS Cloud signaling and may not connect on restrictive networks."
 }
