@@ -1,0 +1,7 @@
+{
+  "version": "0.2.10",
+  "channel": "alpha",
+  "apkUrl": "https://github.com/volve1337/yosi-break-alpha/releases/download/untagged-405aa65565000c0137ed/yosi-break-0.2.10-alpha.apk",
+  "sha256": "9f4262595d018c75bc20432bd94c9907c83f054c8a89c2af61a83448f75a99ee",
+  "notes": "Alpha test build. Includes saved profile themes, Playback settings, Vyla playback and in-app update notices. Testers configure their own TMDB key in Profile → Player settings → Open Cinema. Signed with the existing test certificate for compatibility with earlier test APKs."
+}
