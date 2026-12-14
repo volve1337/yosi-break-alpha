@@ -1,7 +1,7 @@
 {
-  "version": "0.2.16",
+  "version": "0.2.17",
   "channel": "alpha",
-  "apkUrl": "https://github.com/volve1337/yosi-break-alpha/releases/download/v0.2.16-alpha.1/yosi-break-0.2.16-alpha.apk",
-  "sha256": "83ca18bb030c68e787287c149e56b7ad4f8e7e5cdd2243519dcf6615c9c781db",
-  "notes": "Android startup hotfix. Fixed the player startup failure in 0.2.15 that caused a long splash screen and connection refused when opening a title. The catalog now waits for both services. Providers load independently so one incompatible adapter cannot prevent player startup. Install over 0.2.15 to keep your settings."
+  "apkUrl": "https://github.com/volve1337/yosi-break-alpha/releases/download/v0.2.17-alpha.1/yosi-break-0.2.17-alpha.apk",
+  "sha256": "a93f27e7313cce7a0b98682e5e2bd75c5aea5a9ed998d9e6fbbe3daa86a763e0",
+  "notes": "Android startup and playback fix. Includes the fix for the stuck splash screen and local player connection failure. The player tries another available source for oversized video, short previews and major movie runtime mismatches when catalog metadata is available. Install over the previous alpha to keep settings."
 }
