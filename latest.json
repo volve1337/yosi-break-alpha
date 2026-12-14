@@ -1,7 +1,7 @@
 {
-  "version": "0.2.15",
+  "version": "0.2.16",
   "channel": "alpha",
-  "apkUrl": "https://github.com/volve1337/yosi-break-alpha/releases/download/v0.2.15-alpha.1/yosi-break-0.2.15-alpha.apk",
-  "sha256": "6be9b5a0a6a36ea35a26ffa49524513b33835f75790b455e3b22f5ecee72f2bb",
-  "notes": "Source accuracy alpha. Removed Recap segments and the Skip Recap popup while keeping Intro/credits controls. Anthra is quarantined from discovery, source lists and direct requests after a reported wrong video for The Loud House. Added canonical movie/TV/season/episode request validation and discard guards for stale source responses and completed old discovery sessions. LookMovie search must match title and release year; unrelated first results, year-only matches and ambiguous duplicates are rejected. Provider video identity cannot be proven from a playable manifest alone. Picture-in-picture, adaptive playback, Watch party and saved preferences remain available. Catalog key included with owner approval. Same signing certificate as previous alpha APKs. Physical-phone testing requested."
+  "apkUrl": "https://github.com/volve1337/yosi-break-alpha/releases/download/v0.2.16-alpha.1/yosi-break-0.2.16-alpha.apk",
+  "sha256": "83ca18bb030c68e787287c149e56b7ad4f8e7e5cdd2243519dcf6615c9c781db",
+  "notes": "Android startup hotfix. Fixed the player startup failure in 0.2.15 that caused a long splash screen and connection refused when opening a title. The catalog now waits for both services. Providers load independently so one incompatible adapter cannot prevent player startup. Install over 0.2.15 to keep your settings."
 }
