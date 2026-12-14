@@ -1,7 +1,7 @@
 {
-  "version": "0.2.13",
+  "version": "0.2.14",
   "channel": "alpha",
-  "apkUrl": "https://github.com/volve1337/yosi-break-alpha/releases/download/v0.2.13-alpha.1/yosi-break-0.2.13-alpha.apk",
-  "sha256": "c7d1f7885061744622dedd552c55390c761d1b0ff4944f97975ddc8bf2eece8d",
-  "notes": "Playback performance alpha. Mobile playback starts at 360p on metered connections or 480p on Wi-Fi, then adapts up to 720p (480p on lower-memory/CPU phones), within screen and bitrate limits. Repeated buffering or dropped frames lowers quality with a cooldown. Automatic HLS/DASH downshifts preserve buffered media. Added jitter headroom, removed mobile canvas glow and default video filters, reduced hidden-control work, and avoided redundant network reconfiguration. Watch party uses small rate corrections instead of frequent seeks. No speculative proxy prefetch or 4K-only downloads. Saved settings are preserved. Catalog key included with owner approval. Same signing certificate as previous alpha APKs. Real-phone testing requested."
+  "apkUrl": "https://github.com/volve1337/yosi-break-alpha/releases/download/v0.2.14-alpha.1/yosi-break-0.2.14-alpha.apk",
+  "sha256": "08c13609928e01e8b0331dc2a61b42abfa8c39bd61221f3859896379f4701864",
+  "notes": "Playback and picture-in-picture alpha. Fixed false source stops caused by strict bitrate budgets, stale browser speed estimates, missing HLS resolution metadata, and downshifts below the lowest available rendition. Prefer 360p/480p startup and up to 720p on phones, with the lightest screen-sized fallback when needed (never above 1080p on mobile). Larger bounded buffers preserve adaptive streaming without speculative proxy downloads. Watch party no longer propagates source-switch pauses or repeatedly seeks buffering guests into unbuffered media; explicit host pause/seek remains synchronized. Added native Android 8+ picture-in-picture: use the PiP button or press Home during playback; closing PiP stops hidden playback. Themes and preferences are preserved. Catalog key included with owner approval. Same signing certificate as previous alpha APKs. Physical-phone testing requested."
 }
