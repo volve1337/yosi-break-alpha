@@ -1,7 +1,7 @@
 {
   "version": "0.2.12",
   "channel": "alpha",
-  "apkUrl": "https://github.com/volve1337/yosi-break-alpha/releases/download/untagged-6b833a66c14103f7ad40/yosi-break-0.2.12-alpha.apk",
+  "apkUrl": "https://github.com/volve1337/yosi-break-alpha/releases/download/v0.2.12-alpha.1/yosi-break-0.2.12-alpha.apk",
   "sha256": "a974ebbaa88cd5df3812c7cc090f5821465dec05ce2c06d1588a2eb8d6de4d95",
   "notes": "Alpha test build. Compact Watch party icon now follows player controls and auto-hides. Data-saving playback selects a screen-sized rendition before starting media downloads, with up to 720p on metered mobile connections and up to 1080p on Wi-Fi, subject to hardware and bitrate budgets. Smaller buffers, no speculative proxy prefetch, manifest-only source probes and limited source discovery reduce unnecessary traffic. Oversized single-rendition sources are stopped rather than silently streaming 4K. Saved settings and Watch party synchronization are preserved. Catalog key included with owner approval. Same signing certificate as previous alpha APKs."
 }
