@@ -1,7 +1,7 @@
 {
-  "version": "0.2.12",
+  "version": "0.2.13",
   "channel": "alpha",
-  "apkUrl": "https://github.com/volve1337/yosi-break-alpha/releases/download/v0.2.12-alpha.1/yosi-break-0.2.12-alpha.apk",
-  "sha256": "a974ebbaa88cd5df3812c7cc090f5821465dec05ce2c06d1588a2eb8d6de4d95",
-  "notes": "Alpha test build. Compact Watch party icon now follows player controls and auto-hides. Data-saving playback selects a screen-sized rendition before starting media downloads, with up to 720p on metered mobile connections and up to 1080p on Wi-Fi, subject to hardware and bitrate budgets. Smaller buffers, no speculative proxy prefetch, manifest-only source probes and limited source discovery reduce unnecessary traffic. Oversized single-rendition sources are stopped rather than silently streaming 4K. Saved settings and Watch party synchronization are preserved. Catalog key included with owner approval. Same signing certificate as previous alpha APKs."
+  "apkUrl": "https://github.com/volve1337/yosi-break-alpha/releases/download/v0.2.13-alpha.1/yosi-break-0.2.13-alpha.apk",
+  "sha256": "c7d1f7885061744622dedd552c55390c761d1b0ff4944f97975ddc8bf2eece8d",
+  "notes": "Playback performance alpha. Mobile playback starts at 360p on metered connections or 480p on Wi-Fi, then adapts up to 720p (480p on lower-memory/CPU phones), within screen and bitrate limits. Repeated buffering or dropped frames lowers quality with a cooldown. Automatic HLS/DASH downshifts preserve buffered media. Added jitter headroom, removed mobile canvas glow and default video filters, reduced hidden-control work, and avoided redundant network reconfiguration. Watch party uses small rate corrections instead of frequent seeks. No speculative proxy prefetch or 4K-only downloads. Saved settings are preserved. Catalog key included with owner approval. Same signing certificate as previous alpha APKs. Real-phone testing requested."
 }
